@@ -1,0 +1,32 @@
+{
+  "modelo": "modelo-es-ru-finetuned",
+  "dispositivo": "cuda",
+  "validacion": "corpus/validacion.csv",
+  "test": "corpus/test.csv",
+  "semilla_subconjunto_validacion": 42,
+  "pares_validacion": 128,
+  "configuraciones": {
+    "B1": {
+      "num_beams": 4,
+      "length_penalty": 1.0
+    },
+    "O1": {
+      "num_beams": 4,
+      "length_penalty": 1.2831
+    },
+    "O2": {
+      "num_beams": 4,
+      "length_penalty": 1.3121
+    },
+    "O3": {
+      "num_beams": 4,
+      "length_penalty": 1.288
+    }
+  },
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "sacrebleu_version": "2.6.0",
+  "transformers_version": "5.23.0",
+  "torch_version": "2.15.0+cu134",
+  "regla": "La configuracion ganadora O2 fue seleccionada previamente en validacion; no elegir otra con los resultados de test."
+}

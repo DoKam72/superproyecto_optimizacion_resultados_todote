@@ -1,0 +1,6 @@
+@"
+modelo-es-ru-finetuned/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+"@ | Out-File -Encoding utf8 .gitignore

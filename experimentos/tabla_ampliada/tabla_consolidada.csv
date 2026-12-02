@@ -1,0 +1,5 @@
+﻿ID,variante,semilla,num_beams,length_penalty,evaluaciones_ABC,chrF_validacion_128,BLEU_test_1636,chrF_test_1636,tiempo_inferencia_test_s,tiempo_busqueda_ABC_s
+B1,Modelo base,—,4,1.0,No aplica,40.7721,14.0958,39.6735,259.3324,
+O1,ABC semilla 42,42,4,1.2831,71,41.074538,14.072512,39.76367,280.0707,964.23
+O2,ABC semilla 123 (ganadora),123,4,1.3121,91,41.089628,14.0657,39.7656,209.9651,901.89
+O3,ABC semilla 2026,2026,4,1.288,77,41.074538,14.055054,39.760911,324.7054,773.171

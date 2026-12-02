@@ -1,0 +1,4 @@
+ejecucion,semilla,mejor_chrf_validacion,iteraciones,duracion_segundos,num_beams,length_penalty
+1,42,41.074538,10,964.23,4,1.2831
+2,123,41.089628,10,901.89,4,1.3121
+3,2026,41.074538,10,773.171,4,1.288

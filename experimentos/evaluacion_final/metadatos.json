@@ -1,0 +1,26 @@
+{
+  "tipo": "test_completo",
+  "nota": "No seleccionar parámetros usando este resultado de test",
+  "total_original_test": 1636,
+  "pares_evaluados": 1636,
+  "semilla_muestreo": null,
+  "hash_ids_sha256": "f624658c49deb2a5bdb51be14d94ec1794f3fd65aefc906d883b49ea0fa94ca7",
+  "modelo": "modelo-es-ru-finetuned",
+  "configuracion_base": {
+    "num_beams": 4,
+    "length_penalty": 1.0
+  },
+  "configuracion_abc": {
+    "num_beams": 4,
+    "length_penalty": 1.3121
+  },
+  "max_tokens_entrada_y_salida": 128,
+  "batch_size": 8,
+  "dispositivo": "cuda",
+  "version_torch": "2.15.0+cu134",
+  "version_transformers": "5.23.0",
+  "version_sacrebleu": "2.6.0",
+  "firma_BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "firma_chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "python": "3.14.6"
+}

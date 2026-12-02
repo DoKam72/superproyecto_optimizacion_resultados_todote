@@ -1,0 +1,4 @@
+configuracion,BLEU,chrF,tiempo_segundos
+base,14.1007,38.4415,7.871
+abc,14.1095,38.5488,7.0232
+diferencia_ABC_menos_base,0.0088,0.1073,-0.8478

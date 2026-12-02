@@ -1,0 +1,4 @@
+﻿ID,conjunto,pares,BLEU,chrF,tiempo_inferencia_segundos
+B1,validacion_128,128,,40.772091,23.7733
+O1,test_completo,1636,14.072512,39.76367,280.0707
+O3,test_completo,1636,14.055054,39.760911,324.7054

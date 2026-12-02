@@ -1,0 +1,29 @@
+{
+  "promedio_mejor_chrf_validacion": 41.079567999999995,
+  "desviacion_estandar_muestral": 0.008712215562071865,
+  "mejor_ejecucion": 2,
+  "configuracion_final": {
+    "num_beams": 4,
+    "length_penalty": 1.3121
+  },
+  "pares_validacion": 128,
+  "semillas": [
+    42,
+    123,
+    2026
+  ],
+  "poblacion": 5,
+  "iteraciones": 10,
+  "limite_abandono": 5,
+  "max_tokens": 128,
+  "batch_size": 8,
+  "metrica": "SacreBLEU CHRF() (chrF)",
+  "version_sacrebleu": "2.6.0",
+  "version_transformers": "5.23.0",
+  "version_torch": "2.15.0+cu134",
+  "dispositivo": "cuda",
+  "modelo": "C:\\Users\\pedro\\OneDrive\\Desktop\\proyecto\\modelo-es-ru-finetuned",
+  "validacion": "C:\\Users\\pedro\\OneDrive\\Desktop\\proyecto\\corpus\\validacion.csv",
+  "modo_subconjunto": true,
+  "evaluaciones_unicas": 237
+}

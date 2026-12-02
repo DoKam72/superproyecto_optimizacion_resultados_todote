@@ -1,0 +1,11 @@
+Filtros,Registros
+Registros originales,16793
+Vacíos o sin letras en es/ru,0
+"es y ru idénticos (numeros romanos, nombres, sin traducir)",241
+Cirílico dentro del texto en español,0
+Texto que debería estar en ruso,51
+Demasiado largos (>100 palabras),49
+Razón de longitud <0.25 o >4),38
+Claves vacías tras normalizar,0
+Pares duplicados exactos o equivalentes,49
+Registros tras limpieza,16365
